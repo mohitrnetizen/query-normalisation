@@ -1,5 +1,3 @@
-query = input("Enter Your Query: ")
-
 def lowercase(query):
     query = query.lower()
     return query
@@ -35,4 +33,3 @@ def normalise_query(query):
 
     return query
 
-print(normalise_query(query))
